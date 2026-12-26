@@ -2,10 +2,6 @@
 
 This repository contains MATLAB and Simulink projects, experiments, and reports collected under several mini-projects.
 
-## Data centre automation
-
-- [Cooling fault detection in MATLAB](Data-Centre-Cooling-Diagnostics/) — Compare alarm delays for a blocked filter, a coolant leak and a slowing fan using simulated sensor readings.
-
 Top-level folders (high-level summary):
 
 - (MINI_PROJECT_01) AUTOMOTIVE_FAN_CONTROL — Fan control Simulink models, harnesses and report PDFs
