@@ -1,8 +1,8 @@
 # Week 02 Viva Preparation
 
-**Student:** NIKUL<br>
-**Semester:** WS-26/27<br>
-**Course:** CONTACTLESS SENSORS
+Nikul Prajapati · TH Deggendorf<br>
+WS 2026/27<br>
+Contactless Sensor Systems
 
 ## Questions and concise answers
 

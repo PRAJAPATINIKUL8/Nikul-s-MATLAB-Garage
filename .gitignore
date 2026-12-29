@@ -38,3 +38,29 @@ codegen/
 # SimBiology backup files
 *.sbproj.backup
 *.sbproj.bak
+
+# Local MATLAB sessions, native builds and OS metadata
+.DS_Store
+Thumbs.db
+*.o
+*.obj
+*.exe
+*.dll
+*.dylib
+*.so
+*_ert_rtw/
+*_grt_rtw/
+*_autosar_rtw/
+_sfprj/
+sldv_output/
+m2m_*/
+/build/
+*.slx.bak
+*.slx.autosave
+*.log
+
+# Notebook environments
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env

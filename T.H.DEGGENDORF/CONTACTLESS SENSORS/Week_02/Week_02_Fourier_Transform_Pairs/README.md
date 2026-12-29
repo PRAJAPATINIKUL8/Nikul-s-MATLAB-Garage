@@ -1,36 +1,31 @@
-# Week 02 - Fourier Transform Pairs
+# Fourier transform pairs and two-source interference
 
-This assignment compares the Fourier transform of a unit-area rectangular pulse with its theoretical sinc transform, then studies the discrete harmonics of a periodic rectangle train. The supplied cosine-sign formula is used as the fixed 50% duty-cycle example. A separate, explicitly modified periodic rectangle is used to vary pulse width.
+Nikul Prajapati · Contactless Sensor Systems · TH Deggendorf · WS 2026/27
 
-## Files
+The first notebook compares a sampled rectangle with its continuous sinc transform. The second uses two coherent ultrasound sources to compare the spherical-wave field with a far-field approximation.
 
-- `Nikul_Week_02_Fourier_Transform_Pairs.ipynb` - explanations, plots, FFT calculations, and numerical checks.
-- `Nikul_Week_02_Viva_Preparation.md` - 20 viva questions and concise answers.
-- `requirements.txt` - the two Python packages used by the notebook.
+| Experiment | Numerical check |
+| --- | --- |
+| [Week 02 · Fourier transform pairs](Nikul_Week_02_Fourier_Transform_Pairs.ipynb) | All three unit-area pulses have a DC value of 1. The 50% train has no even nonzero harmonics. |
+| [Lab 03 · Double slit](LAB_ASSIGNMENT_03/Lab_Assignment_03_Nikul_Prajapati.ipynb) | At 0.6 m the predicted fringe spacing is 88.86 mm. RMS amplitude error is 0.77% of the numerical peak across the full observation line. |
 
-## Requirements
-
-- Python 3.14 or newer
-- NumPy
-- Matplotlib
-- Jupyter Notebook support
-
-## Installation
-
-From this directory, create and activate a virtual environment using Python 3.14, then install the listed packages:
-
-```bash
-python3.14 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-```
-
-Install Jupyter Notebook support in the same environment if it is not already available:
-
-```bash
-python -m pip install notebook ipykernel
-```
+[Fourier review questions](Nikul_Week_02_Viva_Preparation.md) · [Wavefield and amplitude plots](LAB_ASSIGNMENT_03/figures)
 
 ## Run
 
-Open `Nikul_Week_02_Fourier_Transform_Pairs.ipynb` in Jupyter or VS Code, select the Python 3.14 environment, and run all cells from top to bottom. The notebook includes assertions for pulse height and area, the zero-frequency value, frequency-bin alignment, and agreement between the numerical FFT and theoretical results.
+From this directory, create a Python environment and open Jupyter.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt notebook ipykernel
+python -m notebook
+```
+
+On Windows use `.venv\Scripts\activate` in Command Prompt. Select the same Python environment in either notebook. Run the cells in order. The lab writes four figures under `figures/` relative to the notebook's working directory. Running it again replaces those figures.
+
+Both notebooks use synthetic data. The code cells and assertions ran under Python 3.12.16 with NumPy 2.3.5 and Matplotlib 3.10.8. Both files passed notebook schema validation. The ultrasound model assumes an unbounded medium and ignores absorption and transducer directivity.
+
+The FFT uses a half-sample phase correction for the centered time grid. See [NumPy's frequency ordering](https://numpy.org/doc/stable/reference/generated/numpy.fft.fftshift.html) and [normalized sinc](https://numpy.org/doc/stable/reference/generated/numpy.sinc.html).
+
+AI assisted with the portability changes, numerical checks and documentation.
