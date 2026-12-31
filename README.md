@@ -44,6 +44,7 @@ verifyModels
 | [09 · Instrument cluster](automotive/09-instrument-cluster) | [clusterSpeed](automotive/09-instrument-cluster/clusterSpeed.m) | [SLX](automotive/09-instrument-cluster/Garage_clusterSpeed.slx) | Filtering and invalid readings |
 | [10 · Vehicle dynamics](automotive/10-vehicle-dynamics) | [vehicleStep](automotive/10-vehicle-dynamics/vehicleStep.m) | [SLX](automotive/10-vehicle-dynamics/Garage_vehicleStep.slx) | Acceleration and coasting |
 | [11 · Quarter-car suspension](automotive/11-quarter-car-suspension) | [quarterCar.m](automotive/11-quarter-car-suspension/quarterCar.m) | Standalone MATLAB | Body acceleration RMS and peak travel · [separate test](automotive/11-quarter-car-suspension/testQuarterCar.m) |
+| [12 · Traction motor thermal derating](automotive/12-motor-thermal-derating) | [motorThermalDerating.m](automotive/12-motor-thermal-derating/motorThermalDerating.m) | Standalone MATLAB | Peak winding temperature and unmet torque · [separate test](automotive/12-motor-thermal-derating/testMotorThermalDerating.m) |
 
 ## Numerical studies and coursework
 
