@@ -46,6 +46,7 @@ verifyModels
 | [11 · Quarter-car suspension](automotive/11-quarter-car-suspension) | [quarterCar.m](automotive/11-quarter-car-suspension/quarterCar.m) | Standalone MATLAB | Body acceleration RMS and peak travel · [separate test](automotive/11-quarter-car-suspension/testQuarterCar.m) |
 | [12 · Traction motor thermal derating](automotive/12-motor-thermal-derating) | [motorThermalDerating.m](automotive/12-motor-thermal-derating/motorThermalDerating.m) | Standalone MATLAB | Peak winding temperature and unmet torque · [separate test](automotive/12-motor-thermal-derating/testMotorThermalDerating.m) |
 | [13 · Regenerative brake blending](automotive/13-regenerative-braking) | [regenerativeBraking.m](automotive/13-regenerative-braking/regenerativeBraking.m) | Standalone MATLAB | Energy balance and friction demand · [separate test](automotive/13-regenerative-braking/testRegenerativeBraking.m) |
+| [14 · Tyre pressure diagnostics](automotive/14-tyre-pressure-diagnostics) | [tyrePressureDiagnostics.m](automotive/14-tyre-pressure-diagnostics/tyrePressureDiagnostics.m) | Standalone MATLAB | False leak alarms and detection delay · [separate test](automotive/14-tyre-pressure-diagnostics/testTyrePressureDiagnostics.m) |
 
 ## Numerical studies and coursework
 

@@ -1,0 +1,5 @@
+Scenario,Method,FalseEvents,FalseMinutes,Delay_min
+Sealed,Raw,2,1350,NaN
+Sealed,Compensated,0,0,NaN
+Leak,Raw,2,1350,1125
+Leak,Compensated,0,0,740
